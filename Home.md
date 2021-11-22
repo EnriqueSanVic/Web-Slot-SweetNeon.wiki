@@ -1,0 +1,9 @@
+# User Interface Images
+
+![Screenshot of slot without action.](https://github.com/EnriqueSanVic/Web-Slot-SweetNeon/blob/main/screenshots/slot1.PNG)
+
+![Screenshot of slot with roller retainer.](https://github.com/EnriqueSanVic/Web-Slot-SweetNeon/blob/main/screenshots/slot2.PNG)
+
+![Screenshot of slot with action of prize.](https://github.com/EnriqueSanVic/Web-Slot-SweetNeon/blob/main/screenshots/slot3.PNG)
+
+
